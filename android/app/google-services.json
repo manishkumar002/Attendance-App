@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "676055509374",
+    "project_id": "SMARTZ-b6e10",
+    "storage_bucket": "smart-access-b6e10.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676055509374:android:fab0c7571eac45960bab2f",
+        "android_client_info": {
+          "package_name": "com.SMARTZ"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLwJ2iEGmnnKyWW5WTs9TDagsH2QXScHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

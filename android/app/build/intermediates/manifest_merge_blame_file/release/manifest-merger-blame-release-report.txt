@@ -1,0 +1,778 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.SMARTZ"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:3:5-67
+11-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:4:5-65
+12-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:4:22-62
+13    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+13-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:5:5-81
+13-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:5:22-78
+14    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+14-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:6:5-79
+14-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:6:22-76
+15    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+15-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:7:5-81
+15-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:7:22-78
+16    <uses-permission android:name="android.permission.READ_CONTACTS" />
+16-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:8:5-72
+16-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:8:22-69
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:9:5-76
+17-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:9:22-74
+18    <uses-permission android:name="android.permission.WAKE_LOCK" />
+18-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:8:5-68
+18-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:8:22-65
+19    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+19-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:9:5-79
+19-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:9:22-76
+20    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+20-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:26:5-82
+20-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:26:22-79
+21    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+21-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:25:5-79
+21-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:25:22-76
+22    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+22-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:26:5-88
+22-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:26:22-85
+23    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+23-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:27:5-82
+23-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:27:22-79
+24    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+24-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:26:5-110
+24-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:26:22-107
+25
+26    <uses-feature
+26-->[com.google.android.gms:play-services-maps:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/bad5cc44f1d8af5f3d864837cdfc783c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:26:5-28:35
+27        android:glEsVersion="0x00020000"
+27-->[com.google.android.gms:play-services-maps:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/bad5cc44f1d8af5f3d864837cdfc783c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:27:9-41
+28        android:required="true" />
+28-->[com.google.android.gms:play-services-maps:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/bad5cc44f1d8af5f3d864837cdfc783c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:28:9-32
+29
+30    <queries>
+30-->[com.google.android.gms:play-services-maps:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/bad5cc44f1d8af5f3d864837cdfc783c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:30:5-34:15
+31
+32        <!-- Needs to be explicitly declared on Android R+ -->
+33        <package android:name="com.google.android.apps.maps" />
+33-->[com.google.android.gms:play-services-maps:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/bad5cc44f1d8af5f3d864837cdfc783c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:9-64
+33-->[com.google.android.gms:play-services-maps:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/bad5cc44f1d8af5f3d864837cdfc783c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:18-61
+34    </queries>
+35
+36    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+36-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:27:5-81
+36-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:27:22-78
+37    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+37-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:28:5-77
+37-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:28:22-74
+38
+39    <permission
+39-->[androidx.core:core:1.9.0] /home/xteam-8/.gradle/caches/transforms-3/e0368810b7d0fcfcbe7a5a159928ab6c/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+40        android:name="com.SMARTZ.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+40-->[androidx.core:core:1.9.0] /home/xteam-8/.gradle/caches/transforms-3/e0368810b7d0fcfcbe7a5a159928ab6c/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+41        android:protectionLevel="signature" />
+41-->[androidx.core:core:1.9.0] /home/xteam-8/.gradle/caches/transforms-3/e0368810b7d0fcfcbe7a5a159928ab6c/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+42
+43    <uses-permission android:name="com.SMARTZ.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- for android -->
+43-->[androidx.core:core:1.9.0] /home/xteam-8/.gradle/caches/transforms-3/e0368810b7d0fcfcbe7a5a159928ab6c/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+43-->[androidx.core:core:1.9.0] /home/xteam-8/.gradle/caches/transforms-3/e0368810b7d0fcfcbe7a5a159928ab6c/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+44    <!-- <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS"/> -->
+45    <!-- <uses-permission android:name="com.android.launcher.permission.WRITE_SETTINGS"/> -->
+46    <!-- <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" /> -->
+47    <!-- <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" /> -->
+48    <!-- for Samsung -->
+49    <uses-permission android:name="com.sec.android.provider.badge.permission.READ" />
+49-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:19:5-86
+49-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:19:22-83
+50    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE" /> <!-- for htc -->
+50-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:20:5-87
+50-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:20:22-84
+51    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS" />
+51-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:23:5-81
+51-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:23:22-78
+52    <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT" /> <!-- for sony -->
+52-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:24:5-83
+52-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:24:22-80
+53    <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE" />
+53-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:27:5-88
+53-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:27:22-85
+54    <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE" /> <!-- for apex -->
+54-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:28:5-92
+54-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:28:22-89
+55    <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT" /> <!-- for solid -->
+55-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:31:5-84
+55-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:31:22-81
+56    <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE" /> <!-- for huawei -->
+56-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:34:5-83
+56-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:34:22-80
+57    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+57-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:37:5-91
+57-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:37:22-88
+58    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+58-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:38:5-92
+58-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:38:22-89
+59    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" /> <!-- for ZUK -->
+59-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:39:5-93
+59-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:39:22-90
+60    <uses-permission android:name="android.permission.READ_APP_BADGE" /> <!-- for OPPO -->
+60-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:42:5-73
+60-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:42:22-70
+61    <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS" />
+61-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:45:5-82
+61-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:45:22-79
+62    <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS" /> <!-- for EvMe -->
+62-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:46:5-83
+62-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:46:22-80
+63    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_READ" />
+63-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:49:5-88
+63-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:49:22-85
+64    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_WRITE" />
+64-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:50:5-89
+64-->[me.leolin:ShortcutBadger:1.1.22] /home/xteam-8/.gradle/caches/transforms-3/d1d4d9d3e4cb0606cb716327aed4d01a/transformed/jetified-ShortcutBadger-1.1.22/AndroidManifest.xml:50:22-86
+65
+66    <application
+66-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:10:5-33:19
+67        android:name="com.SMARTZ.MainApplication"
+67-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:11:7-38
+68        android:allowBackup="false"
+68-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:15:7-34
+69        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+69-->[androidx.core:core:1.9.0] /home/xteam-8/.gradle/caches/transforms-3/e0368810b7d0fcfcbe7a5a159928ab6c/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+70        android:extractNativeLibs="true"
+71        android:icon="@mipmap/ic_launcher"
+71-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:13:7-41
+72        android:label="@string/app_name"
+72-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:12:7-39
+73        android:roundIcon="@mipmap/ic_launcher_round"
+73-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:14:7-52
+74        android:theme="@style/AppTheme" >
+74-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:16:7-38
+75        <meta-data
+75-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:18:8-20:71
+76            android:name="com.google.android.geo.API_KEY"
+76-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:19:13-58
+77            android:value="AIzaSyACYG96Ugg2qAv2VHpmqkvItYTeQ2_-CsI" />
+77-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:20:13-68
+78
+79        <activity
+79-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:21:7-32:18
+80            android:name="com.SMARTZ.MainActivity"
+80-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:22:9-37
+81            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+81-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:24:9-118
+82            android:exported="true"
+82-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:27:9-32
+83            android:label="@string/app_name"
+83-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:23:9-41
+84            android:launchMode="singleTask"
+84-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:25:9-40
+85            android:windowSoftInputMode="adjustResize" >
+85-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:26:9-51
+86            <intent-filter>
+86-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:28:9-31:25
+87                <action android:name="android.intent.action.MAIN" />
+87-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:29:13-65
+87-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:29:21-62
+88
+89                <category android:name="android.intent.category.LAUNCHER" />
+89-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:30:13-73
+89-->/home/xteam-8/Desktop/attendance/android/app/src/main/AndroidManifest.xml:30:23-70
+90            </intent-filter>
+91        </activity>
+92
+93        <service
+93-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:12:9-14:40
+94            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingHeadlessService"
+94-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:13:13-103
+95            android:exported="false" />
+95-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:14:13-37
+96        <service
+96-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:15:9-21:19
+97            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingService"
+97-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:16:13-95
+98            android:exported="false" >
+98-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:17:13-37
+99            <intent-filter>
+99-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:18:13-20:29
+100                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+100-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:19:17-78
+100-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:19:25-75
+101            </intent-filter>
+102        </service>
+103
+104        <receiver
+104-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:23:9-30:20
+105            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingReceiver"
+105-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:24:13-96
+106            android:exported="true"
+106-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:25:13-36
+107            android:permission="com.google.android.c2dm.permission.SEND" >
+107-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:26:13-73
+108            <intent-filter>
+108-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:27:13-29:29
+109                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+109-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:28:17-81
+109-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:28:25-78
+110            </intent-filter>
+111        </receiver>
+112
+113        <meta-data
+113-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:32:9-34:36
+114            android:name="firebase_messaging_auto_init_enabled"
+114-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:33:13-64
+115            android:value="true" />
+115-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:34:13-33
+116        <meta-data
+116-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:35:9-37:32
+117            android:name="com.google.firebase.messaging.default_notification_channel_id"
+117-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:36:13-89
+118            android:value="" />
+118-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:37:13-29
+119        <meta-data
+119-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:38:9-40:47
+120            android:name="com.google.firebase.messaging.default_notification_color"
+120-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:39:13-84
+121            android:resource="@color/white" />
+121-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:40:13-44
+122        <meta-data
+122-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:9:9-11:36
+123            android:name="app_data_collection_default_enabled"
+123-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:10:13-63
+124            android:value="true" />
+124-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:11:13-33
+125
+126        <service
+126-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:13:9-21:19
+127            android:name="com.google.firebase.components.ComponentDiscoveryService"
+127-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:14:13-84
+128            android:directBootAware="true"
+128-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:15:13-43
+129            android:exported="false" >
+129-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:16:13-37
+130            <meta-data
+130-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:18:13-20:85
+131                android:name="com.google.firebase.components:io.invertase.firebase.app.ReactNativeFirebaseAppRegistrar"
+131-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:19:17-120
+132                android:value="com.google.firebase.components.ComponentRegistrar" />
+132-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:20:17-82
+133            <meta-data
+133-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:57:13-59:85
+134                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+134-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:58:17-122
+135                android:value="com.google.firebase.components.ComponentRegistrar" />
+135-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:59:17-82
+136            <meta-data
+136-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:60:13-62:85
+137                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+137-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:61:17-119
+138                android:value="com.google.firebase.components.ComponentRegistrar" />
+138-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:62:17-82
+139            <meta-data
+139-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:37:13-39:85
+140                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+140-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:38:17-139
+141                android:value="com.google.firebase.components.ComponentRegistrar" />
+141-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:39:17-82
+142            <meta-data
+142-->[com.google.firebase:firebase-installations:18.0.0] /home/xteam-8/.gradle/caches/transforms-3/577e231562d2949f5cd858de3e36df85/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:15:13-17:85
+143                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+143-->[com.google.firebase:firebase-installations:18.0.0] /home/xteam-8/.gradle/caches/transforms-3/577e231562d2949f5cd858de3e36df85/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:16:17-130
+144                android:value="com.google.firebase.components.ComponentRegistrar" />
+144-->[com.google.firebase:firebase-installations:18.0.0] /home/xteam-8/.gradle/caches/transforms-3/577e231562d2949f5cd858de3e36df85/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:17:17-82
+145            <meta-data
+145-->[com.google.firebase:firebase-installations:18.0.0] /home/xteam-8/.gradle/caches/transforms-3/577e231562d2949f5cd858de3e36df85/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:18:13-20:85
+146                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+146-->[com.google.firebase:firebase-installations:18.0.0] /home/xteam-8/.gradle/caches/transforms-3/577e231562d2949f5cd858de3e36df85/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:19:17-127
+147                android:value="com.google.firebase.components.ComponentRegistrar" />
+147-->[com.google.firebase:firebase-installations:18.0.0] /home/xteam-8/.gradle/caches/transforms-3/577e231562d2949f5cd858de3e36df85/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:20:17-82
+148            <meta-data
+148-->[com.google.firebase:firebase-common-ktx:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/b8f7123d04fdefab7438a1d36450e28b/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+149                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+149-->[com.google.firebase:firebase-common-ktx:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/b8f7123d04fdefab7438a1d36450e28b/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+150                android:value="com.google.firebase.components.ComponentRegistrar" />
+150-->[com.google.firebase:firebase-common-ktx:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/b8f7123d04fdefab7438a1d36450e28b/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+151            <meta-data
+151-->[com.google.firebase:firebase-common:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/34af680452261a0eecab7203e48da753/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+152                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+152-->[com.google.firebase:firebase-common:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/34af680452261a0eecab7203e48da753/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+153                android:value="com.google.firebase.components.ComponentRegistrar" />
+153-->[com.google.firebase:firebase-common:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/34af680452261a0eecab7203e48da753/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+154            <meta-data
+154-->[com.google.firebase:firebase-datatransport:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/e552875020e2f0459c49510ee525c2fa/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:25:13-27:85
+155                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+155-->[com.google.firebase:firebase-datatransport:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/e552875020e2f0459c49510ee525c2fa/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:26:17-115
+156                android:value="com.google.firebase.components.ComponentRegistrar" />
+156-->[com.google.firebase:firebase-datatransport:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/e552875020e2f0459c49510ee525c2fa/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:27:17-82
+157        </service>
+158
+159        <provider
+159-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:23:9-27:38
+160            android:name="io.invertase.firebase.app.ReactNativeFirebaseAppInitProvider"
+160-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:24:13-88
+161            android:authorities="com.SMARTZ.reactnativefirebaseappinitprovider"
+161-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:25:13-86
+162            android:exported="false"
+162-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:26:13-37
+163            android:initOrder="99" />
+163-->[:react-native-firebase_app] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:27:13-35
+164        <provider
+164-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:8:9-16:20
+165            android:name="com.imagepicker.ImagePickerProvider"
+165-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:9:13-63
+166            android:authorities="com.SMARTZ.imagepickerprovider"
+166-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:10:13-71
+167            android:exported="false"
+167-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:11:13-37
+168            android:grantUriPermissions="true" >
+168-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:12:13-47
+169            <meta-data
+169-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:13:13-15:70
+170                android:name="android.support.FILE_PROVIDER_PATHS"
+170-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:14:17-67
+171                android:resource="@xml/imagepicker_provider_paths" />
+171-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:15:17-67
+172        </provider>
+173        <provider
+173-->[:react-native-share] /home/xteam-8/Desktop/attendance/node_modules/react-native-share/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:8:9-16:20
+174            android:name="cl.json.RNShareFileProvider"
+174-->[:react-native-share] /home/xteam-8/Desktop/attendance/node_modules/react-native-share/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:9:13-55
+175            android:authorities="com.SMARTZ.rnshare.fileprovider"
+175-->[:react-native-share] /home/xteam-8/Desktop/attendance/node_modules/react-native-share/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:10:13-72
+176            android:exported="false"
+176-->[:react-native-share] /home/xteam-8/Desktop/attendance/node_modules/react-native-share/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:11:13-37
+177            android:grantUriPermissions="true" >
+177-->[:react-native-share] /home/xteam-8/Desktop/attendance/node_modules/react-native-share/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:12:13-47
+178            <meta-data
+178-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:13:13-15:70
+179                android:name="android.support.FILE_PROVIDER_PATHS"
+179-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:14:17-67
+180                android:resource="@xml/share_download_paths" />
+180-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:15:17-67
+181        </provider>
+182        <provider
+182-->[:react-native-webview] /home/xteam-8/Desktop/attendance/node_modules/react-native-webview/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:8:9-16:20
+183            android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider"
+183-->[:react-native-webview] /home/xteam-8/Desktop/attendance/node_modules/react-native-webview/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:9:13-83
+184            android:authorities="com.SMARTZ.fileprovider"
+184-->[:react-native-webview] /home/xteam-8/Desktop/attendance/node_modules/react-native-webview/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:10:13-64
+185            android:exported="false"
+185-->[:react-native-webview] /home/xteam-8/Desktop/attendance/node_modules/react-native-webview/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:11:13-37
+186            android:grantUriPermissions="true" >
+186-->[:react-native-webview] /home/xteam-8/Desktop/attendance/node_modules/react-native-webview/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:12:13-47
+187            <meta-data
+187-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:13:13-15:70
+188                android:name="android.support.FILE_PROVIDER_PATHS"
+188-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:14:17-67
+189                android:resource="@xml/file_provider_paths" />
+189-->[:react-native-image-picker] /home/xteam-8/Desktop/attendance/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:15:17-67
+190        </provider>
+191
+192        <receiver
+192-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:29:9-40:20
+193            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+193-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:30:13-78
+194            android:exported="true"
+194-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:31:13-36
+195            android:permission="com.google.android.c2dm.permission.SEND" >
+195-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:32:13-73
+196            <intent-filter>
+196-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:27:13-29:29
+197                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+197-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:28:17-81
+197-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:28:25-78
+198            </intent-filter>
+199
+200            <meta-data
+200-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:37:13-39:40
+201                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+201-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:38:17-92
+202                android:value="true" />
+202-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:39:17-37
+203        </receiver>
+204        <!--
+205             FirebaseMessagingService performs security checks at runtime,
+206             but set to not exported to explicitly avoid allowing another app to call it.
+207        -->
+208        <service
+208-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:46:9-53:19
+209            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+209-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:47:13-82
+210            android:directBootAware="true"
+210-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:48:13-43
+211            android:exported="false" >
+211-->[com.google.firebase:firebase-messaging:24.0.0] /home/xteam-8/.gradle/caches/transforms-3/f2a3d9f83548a7f3fee1d381a90f0a8b/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:49:13-37
+212            <intent-filter android:priority="-500" >
+212-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:18:13-20:29
+213                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+213-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:19:17-78
+213-->[:react-native-firebase_messaging] /home/xteam-8/Desktop/attendance/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/release/AndroidManifest.xml:19:25-75
+214            </intent-filter>
+215        </service>
+216
+217        <property
+217-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:30:9-32:61
+218            android:name="android.adservices.AD_SERVICES_CONFIG"
+218-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:31:13-65
+219            android:resource="@xml/ga_ad_services_config" />
+219-->[com.google.android.gms:play-services-measurement-api:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/bd3c84a490625185e45eea2c3d375187/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:32:13-58
+220
+221        <receiver
+221-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:29:9-33:20
+222            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+222-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:30:13-85
+223            android:enabled="true"
+223-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:31:13-35
+224            android:exported="false" >
+224-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:32:13-37
+225        </receiver>
+226
+227        <service
+227-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:35:9-38:40
+228            android:name="com.google.android.gms.measurement.AppMeasurementService"
+228-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:36:13-84
+229            android:enabled="true"
+229-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:37:13-35
+230            android:exported="false" />
+230-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:38:13-37
+231        <service
+231-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:39:9-43:72
+232            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+232-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:40:13-87
+233            android:enabled="true"
+233-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:41:13-35
+234            android:exported="false"
+234-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:42:13-37
+235            android:permission="android.permission.BIND_JOB_SERVICE" />
+235-->[com.google.android.gms:play-services-measurement:22.0.2] /home/xteam-8/.gradle/caches/transforms-3/523d0031409f835246d193df3beeb2d4/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:43:13-69
+236
+237        <uses-library
+237-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /home/xteam-8/.gradle/caches/transforms-3/b92de4c2a42f3a4670a5ea5d76e2add3/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:23:9-25:40
+238            android:name="android.ext.adservices"
+238-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /home/xteam-8/.gradle/caches/transforms-3/b92de4c2a42f3a4670a5ea5d76e2add3/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:24:13-50
+239            android:required="false" />
+239-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /home/xteam-8/.gradle/caches/transforms-3/b92de4c2a42f3a4670a5ea5d76e2add3/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:25:13-37
+240
+241        <activity
+241-->[com.google.android.gms:play-services-auth:21.2.0] /home/xteam-8/.gradle/caches/transforms-3/d8ed8de5a815b5e67c9d36c775f5b9f8/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:23:9-27:75
+242            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+242-->[com.google.android.gms:play-services-auth:21.2.0] /home/xteam-8/.gradle/caches/transforms-3/d8ed8de5a815b5e67c9d36c775f5b9f8/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:24:13-93
+243            android:excludeFromRecents="true"
+243-->[com.google.android.gms:play-services-auth:21.2.0] /home/xteam-8/.gradle/caches/transforms-3/d8ed8de5a815b5e67c9d36c775f5b9f8/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:25:13-46
+244            android:exported="false"
+244-->[com.google.android.gms:play-services-auth:21.2.0] /home/xteam-8/.gradle/caches/transforms-3/d8ed8de5a815b5e67c9d36c775f5b9f8/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:26:13-37
+245            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+245-->[com.google.android.gms:play-services-auth:21.2.0] /home/xteam-8/.gradle/caches/transforms-3/d8ed8de5a815b5e67c9d36c775f5b9f8/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:27:13-72
+246        <!--
+247            Service handling Google Sign-In user revocation. For apps that do not integrate with
+248            Google Sign-In, this service will never be started.
+249        -->
+250        <service
+250-->[com.google.android.gms:play-services-auth:21.2.0] /home/xteam-8/.gradle/caches/transforms-3/d8ed8de5a815b5e67c9d36c775f5b9f8/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:33:9-37:51
+251            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+251-->[com.google.android.gms:play-services-auth:21.2.0] /home/xteam-8/.gradle/caches/transforms-3/d8ed8de5a815b5e67c9d36c775f5b9f8/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:34:13-89
+252            android:exported="true"
+252-->[com.google.android.gms:play-services-auth:21.2.0] /home/xteam-8/.gradle/caches/transforms-3/d8ed8de5a815b5e67c9d36c775f5b9f8/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:35:13-36
+253            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+253-->[com.google.android.gms:play-services-auth:21.2.0] /home/xteam-8/.gradle/caches/transforms-3/d8ed8de5a815b5e67c9d36c775f5b9f8/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:36:13-107
+254            android:visibleToInstantApps="true" />
+254-->[com.google.android.gms:play-services-auth:21.2.0] /home/xteam-8/.gradle/caches/transforms-3/d8ed8de5a815b5e67c9d36c775f5b9f8/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:37:13-48
+255
+256        <meta-data
+256-->[com.google.maps.android:android-maps-utils:3.8.2] /home/xteam-8/.gradle/caches/transforms-3/4c4c698161b944ce82481bf9f5d67cd1/transformed/jetified-android-maps-utils-3.8.2/AndroidManifest.xml:8:9-10:69
+257            android:name="com.google.android.gms.version"
+257-->[com.google.maps.android:android-maps-utils:3.8.2] /home/xteam-8/.gradle/caches/transforms-3/4c4c698161b944ce82481bf9f5d67cd1/transformed/jetified-android-maps-utils-3.8.2/AndroidManifest.xml:9:13-58
+258            android:value="@integer/google_play_services_version" /> <!-- Needs to be explicitly declared on P+ -->
+258-->[com.google.maps.android:android-maps-utils:3.8.2] /home/xteam-8/.gradle/caches/transforms-3/4c4c698161b944ce82481bf9f5d67cd1/transformed/jetified-android-maps-utils-3.8.2/AndroidManifest.xml:10:13-66
+259        <uses-library
+259-->[com.google.android.gms:play-services-maps:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/bad5cc44f1d8af5f3d864837cdfc783c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:39:9-41:40
+260            android:name="org.apache.http.legacy"
+260-->[com.google.android.gms:play-services-maps:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/bad5cc44f1d8af5f3d864837cdfc783c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:40:13-50
+261            android:required="false" />
+261-->[com.google.android.gms:play-services-maps:18.2.0] /home/xteam-8/.gradle/caches/transforms-3/bad5cc44f1d8af5f3d864837cdfc783c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:41:13-37
+262
+263        <activity
+263-->[com.google.android.gms:play-services-base:18.3.0] /home/xteam-8/.gradle/caches/transforms-3/55c77a7e39886a51599de22eb7d04d4e/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:20:9-22:45
+264            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+264-->[com.google.android.gms:play-services-base:18.3.0] /home/xteam-8/.gradle/caches/transforms-3/55c77a7e39886a51599de22eb7d04d4e/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:20:19-85
+265            android:exported="false"
+265-->[com.google.android.gms:play-services-base:18.3.0] /home/xteam-8/.gradle/caches/transforms-3/55c77a7e39886a51599de22eb7d04d4e/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:22:19-43
+266            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+266-->[com.google.android.gms:play-services-base:18.3.0] /home/xteam-8/.gradle/caches/transforms-3/55c77a7e39886a51599de22eb7d04d4e/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:21:19-78
+267
+268        <provider
+268-->[com.google.firebase:firebase-common:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/34af680452261a0eecab7203e48da753/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+269            android:name="com.google.firebase.provider.FirebaseInitProvider"
+269-->[com.google.firebase:firebase-common:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/34af680452261a0eecab7203e48da753/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+270            android:authorities="com.SMARTZ.firebaseinitprovider"
+270-->[com.google.firebase:firebase-common:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/34af680452261a0eecab7203e48da753/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+271            android:directBootAware="true"
+271-->[com.google.firebase:firebase-common:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/34af680452261a0eecab7203e48da753/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+272            android:exported="false"
+272-->[com.google.firebase:firebase-common:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/34af680452261a0eecab7203e48da753/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+273            android:initOrder="100" />
+273-->[com.google.firebase:firebase-common:21.0.0] /home/xteam-8/.gradle/caches/transforms-3/34af680452261a0eecab7203e48da753/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+274
+275        <service
+275-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/c492a269f5a132a3c3d073886c4e5b83/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:28:9-34:19
+276            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+276-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/c492a269f5a132a3c3d073886c4e5b83/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:29:13-103
+277            android:exported="false" >
+277-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/c492a269f5a132a3c3d073886c4e5b83/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:30:13-37
+278            <meta-data
+278-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/c492a269f5a132a3c3d073886c4e5b83/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:31:13-33:39
+279                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+279-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/c492a269f5a132a3c3d073886c4e5b83/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:32:17-94
+280                android:value="cct" />
+280-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/c492a269f5a132a3c3d073886c4e5b83/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:33:17-36
+281        </service>
+282        <service
+282-->[com.google.android.datatransport:transport-runtime:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/f80b1b3d2dcb67fca1a5d4e447cc91e9/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:26:9-30:19
+283            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+283-->[com.google.android.datatransport:transport-runtime:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/f80b1b3d2dcb67fca1a5d4e447cc91e9/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:27:13-117
+284            android:exported="false"
+284-->[com.google.android.datatransport:transport-runtime:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/f80b1b3d2dcb67fca1a5d4e447cc91e9/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:28:13-37
+285            android:permission="android.permission.BIND_JOB_SERVICE" >
+285-->[com.google.android.datatransport:transport-runtime:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/f80b1b3d2dcb67fca1a5d4e447cc91e9/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:29:13-69
+286        </service>
+287
+288        <receiver
+288-->[com.google.android.datatransport:transport-runtime:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/f80b1b3d2dcb67fca1a5d4e447cc91e9/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:32:9-34:40
+289            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+289-->[com.google.android.datatransport:transport-runtime:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/f80b1b3d2dcb67fca1a5d4e447cc91e9/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:33:13-132
+290            android:exported="false" />
+290-->[com.google.android.datatransport:transport-runtime:3.1.9] /home/xteam-8/.gradle/caches/transforms-3/f80b1b3d2dcb67fca1a5d4e447cc91e9/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:34:13-37
+291
+292        <provider
+292-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:31:9-39:20
+293            android:name="androidx.startup.InitializationProvider"
+293-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:32:13-67
+294            android:authorities="com.SMARTZ.androidx-startup"
+294-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:33:13-68
+295            android:exported="false" >
+295-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:34:13-37
+296            <meta-data
+296-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:36:13-38:52
+297                android:name="androidx.work.WorkManagerInitializer"
+297-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:37:17-68
+298                android:value="androidx.startup" />
+298-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:38:17-49
+299            <meta-data
+299-->[androidx.emoji2:emoji2:1.2.0] /home/xteam-8/.gradle/caches/transforms-3/82b1c96f1e5e49683ada57bca8ba0731/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+300                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+300-->[androidx.emoji2:emoji2:1.2.0] /home/xteam-8/.gradle/caches/transforms-3/82b1c96f1e5e49683ada57bca8ba0731/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+301                android:value="androidx.startup" />
+301-->[androidx.emoji2:emoji2:1.2.0] /home/xteam-8/.gradle/caches/transforms-3/82b1c96f1e5e49683ada57bca8ba0731/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+302            <meta-data
+302-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/xteam-8/.gradle/caches/transforms-3/c22e78b7bdc3a2e28880afec8870b275/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+303                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+303-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/xteam-8/.gradle/caches/transforms-3/c22e78b7bdc3a2e28880afec8870b275/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+304                android:value="androidx.startup" />
+304-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/xteam-8/.gradle/caches/transforms-3/c22e78b7bdc3a2e28880afec8870b275/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+305        </provider>
+306
+307        <service
+307-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:41:9-46:35
+308            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+308-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:42:13-88
+309            android:directBootAware="false"
+309-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:43:13-44
+310            android:enabled="@bool/enable_system_alarm_service_default"
+310-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:44:13-72
+311            android:exported="false" />
+311-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:45:13-37
+312        <service
+312-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:47:9-53:35
+313            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+313-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:48:13-84
+314            android:directBootAware="false"
+314-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:49:13-44
+315            android:enabled="@bool/enable_system_job_service_default"
+315-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:50:13-70
+316            android:exported="true"
+316-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:51:13-36
+317            android:permission="android.permission.BIND_JOB_SERVICE" />
+317-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:52:13-69
+318        <service
+318-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:54:9-59:35
+319            android:name="androidx.work.impl.foreground.SystemForegroundService"
+319-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:55:13-81
+320            android:directBootAware="false"
+320-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:56:13-44
+321            android:enabled="@bool/enable_system_foreground_service_default"
+321-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:57:13-77
+322            android:exported="false" />
+322-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:58:13-37
+323
+324        <receiver
+324-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:61:9-66:35
+325            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+325-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:62:13-88
+326            android:directBootAware="false"
+326-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:63:13-44
+327            android:enabled="true"
+327-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:64:13-35
+328            android:exported="false" />
+328-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:65:13-37
+329        <receiver
+329-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:67:9-77:20
+330            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+330-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:68:13-106
+331            android:directBootAware="false"
+331-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:69:13-44
+332            android:enabled="false"
+332-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:70:13-36
+333            android:exported="false" >
+333-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:71:13-37
+334            <intent-filter>
+334-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:73:13-76:29
+335                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+335-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:74:17-87
+335-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:74:25-84
+336                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+336-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:75:17-90
+336-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:75:25-87
+337            </intent-filter>
+338        </receiver>
+339        <receiver
+339-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:78:9-88:20
+340            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+340-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:79:13-104
+341            android:directBootAware="false"
+341-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:80:13-44
+342            android:enabled="false"
+342-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:81:13-36
+343            android:exported="false" >
+343-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:82:13-37
+344            <intent-filter>
+344-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:84:13-87:29
+345                <action android:name="android.intent.action.BATTERY_OKAY" />
+345-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:85:17-77
+345-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:85:25-74
+346                <action android:name="android.intent.action.BATTERY_LOW" />
+346-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:86:17-76
+346-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:86:25-73
+347            </intent-filter>
+348        </receiver>
+349        <receiver
+349-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:89:9-99:20
+350            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+350-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:90:13-104
+351            android:directBootAware="false"
+351-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:91:13-44
+352            android:enabled="false"
+352-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:92:13-36
+353            android:exported="false" >
+353-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:93:13-37
+354            <intent-filter>
+354-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:95:13-98:29
+355                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+355-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:96:17-83
+355-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:96:25-80
+356                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+356-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:97:17-82
+356-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:97:25-79
+357            </intent-filter>
+358        </receiver>
+359        <receiver
+359-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:100:9-109:20
+360            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+360-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:101:13-103
+361            android:directBootAware="false"
+361-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:102:13-44
+362            android:enabled="false"
+362-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:103:13-36
+363            android:exported="false" >
+363-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:104:13-37
+364            <intent-filter>
+364-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:106:13-108:29
+365                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+365-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:107:17-79
+365-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:107:25-76
+366            </intent-filter>
+367        </receiver>
+368        <receiver
+368-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:110:9-121:20
+369            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+369-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:111:13-88
+370            android:directBootAware="false"
+370-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:112:13-44
+371            android:enabled="false"
+371-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:113:13-36
+372            android:exported="false" >
+372-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:114:13-37
+373            <intent-filter>
+373-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:116:13-120:29
+374                <action android:name="android.intent.action.BOOT_COMPLETED" />
+374-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:117:17-79
+374-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:117:25-76
+375                <action android:name="android.intent.action.TIME_SET" />
+375-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:118:17-73
+375-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:118:25-70
+376                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+376-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:119:17-81
+376-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:119:25-78
+377            </intent-filter>
+378        </receiver>
+379        <receiver
+379-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:122:9-131:20
+380            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+380-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:123:13-99
+381            android:directBootAware="false"
+381-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:124:13-44
+382            android:enabled="@bool/enable_system_alarm_service_default"
+382-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:125:13-72
+383            android:exported="false" >
+383-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:126:13-37
+384            <intent-filter>
+384-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:128:13-130:29
+385                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+385-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:129:17-98
+385-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:129:25-95
+386            </intent-filter>
+387        </receiver>
+388        <receiver
+388-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:132:9-142:20
+389            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+389-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:133:13-78
+390            android:directBootAware="false"
+390-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:134:13-44
+391            android:enabled="true"
+391-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:135:13-35
+392            android:exported="true"
+392-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:136:13-36
+393            android:permission="android.permission.DUMP" >
+393-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:137:13-57
+394            <intent-filter>
+394-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:139:13-141:29
+395                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+395-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:140:17-88
+395-->[androidx.work:work-runtime:2.7.1] /home/xteam-8/.gradle/caches/transforms-3/b97ed8f1b2fdd05730393c0f5445acef/transformed/work-runtime-2.7.1/AndroidManifest.xml:140:25-85
+396            </intent-filter>
+397        </receiver>
+398
+399        <service
+399-->[androidx.room:room-runtime:2.2.5] /home/xteam-8/.gradle/caches/transforms-3/decfb0ecc6c691410d78172237d88296/transformed/room-runtime-2.2.5/AndroidManifest.xml:25:9-28:40
+400            android:name="androidx.room.MultiInstanceInvalidationService"
+400-->[androidx.room:room-runtime:2.2.5] /home/xteam-8/.gradle/caches/transforms-3/decfb0ecc6c691410d78172237d88296/transformed/room-runtime-2.2.5/AndroidManifest.xml:26:13-74
+401            android:directBootAware="true"
+401-->[androidx.room:room-runtime:2.2.5] /home/xteam-8/.gradle/caches/transforms-3/decfb0ecc6c691410d78172237d88296/transformed/room-runtime-2.2.5/AndroidManifest.xml:27:13-43
+402            android:exported="false" />
+402-->[androidx.room:room-runtime:2.2.5] /home/xteam-8/.gradle/caches/transforms-3/decfb0ecc6c691410d78172237d88296/transformed/room-runtime-2.2.5/AndroidManifest.xml:28:13-37
+403
+404        <meta-data
+404-->[com.facebook.soloader:soloader:0.10.5] /home/xteam-8/.gradle/caches/transforms-3/3f7f5c26ffa8dfe5bb5271e88172554e/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:12:9-14:37
+405            android:name="com.facebook.soloader.enabled"
+405-->[com.facebook.soloader:soloader:0.10.5] /home/xteam-8/.gradle/caches/transforms-3/3f7f5c26ffa8dfe5bb5271e88172554e/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:13:13-57
+406            android:value="false" />
+406-->[com.facebook.soloader:soloader:0.10.5] /home/xteam-8/.gradle/caches/transforms-3/3f7f5c26ffa8dfe5bb5271e88172554e/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:14:13-34
+407    </application>
+408
+409</manifest>

@@ -1,0 +1,322 @@
+[
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-xhdpi_node_modules_reactnativecheckbox_img_ic_check_box.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-xhdpi/node_modules_reactnativecheckbox_img_ic_check_box.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-xhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-xhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_leave_application.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_leave_application.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_dailyreport.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_dailyreport.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_entry_footer.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_entry_footer.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_node_modules_reactnavigation_elements_src_assets_backiconmask.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/node_modules_reactnavigation_elements_src_assets_backiconmask.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_markattendance.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_markattendance.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_monthaly_punch.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_monthaly_punch.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_report_footer.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_report_footer.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_company_code_icon.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_company_code_icon.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_node_modules_reactnativecheckbox_img_ic_indeterminate_check_box.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/node_modules_reactnativecheckbox_img_ic_indeterminate_check_box.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_online_offline_machine.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_online_offline_machine.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-xxxhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-xxxhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_approval_footer.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_approval_footer.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_gpsreport.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_gpsreport.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_total_branch.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_total_branch.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_node_modules_reactnativecheckbox_img_ic_check_box.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/node_modules_reactnativecheckbox_img_ic_check_box.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_logout.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_logout.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_exchange.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_exchange.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_node_modules_reactnativedropdownselectlist_assets_images_close.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/node_modules_reactnativedropdownselectlist_assets_images_close.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_dashboard_footer.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_dashboard_footer.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_more.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_more.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_attendancereport.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_attendancereport.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-xhdpi_node_modules_reactnativecheckbox_img_ic_check_box_outline_blank.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-xhdpi/node_modules_reactnativecheckbox_img_ic_check_box_outline_blank.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_total_department.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_total_department.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_daily_punch.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_daily_punch.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_leaverequest.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_leaverequest.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_sallery_roports.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_sallery_roports.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_total_compnies.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_total_compnies.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_node_modules_reactnativedropdownselectlist_assets_images_search.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/node_modules_reactnativedropdownselectlist_assets_images_search.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_rate_us.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_rate_us.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_node_modules_reactnativedropdownselectlist_assets_images_chevron.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/node_modules_reactnativedropdownselectlist_assets_images_chevron.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_help_support.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_help_support.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_backbutton.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_backbutton.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-ldpi_ic_launcher.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-ldpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-ldpi_ic_launcher_round.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-ldpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-xxhdpi_node_modules_reactnativecheckbox_img_ic_check_box.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-xxhdpi/node_modules_reactnativecheckbox_img_ic_check_box.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-hdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-hdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_node_modules_reactnativecheckbox_img_ic_check_box_outline_blank.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/node_modules_reactnativecheckbox_img_ic_check_box_outline_blank.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-xxhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-xxhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_manual_punch.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_manual_punch.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_categories.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_categories.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_total_shift.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_total_shift.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_enter_user_name.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_enter_user_name.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_gps_approval.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_gps_approval.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_grades.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_grades.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_privacy_policy.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_privacy_policy.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_enter_password.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_enter_password.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_node_modules_reactnativedropdownselectlist_assets_images_check.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/node_modules_reactnativedropdownselectlist_assets_images_check.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_leave_approval.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_leave_approval.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_android_icon_masters_icon.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_android_icon_masters_icon.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-mdpi_src_icons_sections.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-mdpi/src_icons_sections.png"
+    },
+    {
+        "merged": "com.SMARTZ.app-merged_res-47:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.SMARTZ.app-main-48:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable_rn_edit_text_material.xml.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-main-48:/drawable/rn_edit_text_material.xml"
+    },
+    {
+        "merged": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-merged_res-47:/drawable-xxhdpi_node_modules_reactnativecheckbox_img_ic_check_box_outline_blank.png.flat",
+        "source": "/home/xteam-8/.gradle/daemon/8.3/com.SMARTZ.app-res-41:/drawable-xxhdpi/node_modules_reactnativecheckbox_img_ic_check_box_outline_blank.png"
+    }
+]
